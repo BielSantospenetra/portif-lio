@@ -1,0 +1,31 @@
+body {
+    background-color: black;
+}
+h1 {
+    color: blue;
+}
+p {
+    color: blue;
+}
+
+
+
+
+.social {
+    color: white;
+    background-color: black;
+    margin: 5px;
+    border-radius: 5px;
+    width: 50px;
+    height: 20px;
+}
+.social:hover {
+  background-color: #555;
+}
+
+
+
+
+
+
+
